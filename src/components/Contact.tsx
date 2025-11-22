@@ -18,40 +18,40 @@ export default function Contact() {
     {
       icon: <MessageSquare className="w-7 h-7" />,
       label: t('contact.wechat'),
-      value: "Eyre2025",
+      value: "xibei1938",
       color: "from-green-500 to-emerald-500"
     },
     {
       icon: <QrCode className="w-7 h-7" />,
       label: t('contact.qq'),
-      value: "1607558792",
+      value: "2919221187",
       color: "from-blue-500 to-cyan-500"
     },
     {
       icon: <Mail className="w-7 h-7" />,
       label: t('contact.email'),
-      value: "eyre@hnu.edu.cn",
-      link: "mailto:eyre@hnu.edu.cn",
+      value: "lwx@stumail.nwu.edu.cn",
+      link: "mailto:lwx@stumail.nwu.edu.cn",
       color: "from-purple-500 to-pink-500"
     },
     {
       icon: <Github className="w-7 h-7" />,
       label: t('contact.github'),
-      value: "Eyre921",
-      link: "https://github.com/Eyre921",
+      value: "Lx050",
+      link: "https://github.com/Lx050",
       color: "from-gray-500 to-gray-700"
     },
     {
       icon: <Youtube className="w-7 h-7" />,
       label: t('contact.bilibili'),
       value: "87851447",
-      link: "https://space.bilibili.com/87851447",
+      link: "https://space.bilibili.com/1473468253",
       color: "from-pink-500 to-rose-500"
     },
     {
       icon: <Globe className="w-7 h-7" />,
       label: t('contact.website'),
-      value: "NFEyre.top",
+      value: "NFEyre.top(该网站作者)",
       link: "https://nfeyre.top/",
       color: "from-orange-500 to-red-500"
     }
@@ -71,44 +71,44 @@ export default function Contact() {
   ]
 
   // Hyperspeed 完整配置：亮色模式只改变背景为浅色
-  const hyperspeedOptions = theme === 'light' 
+  const hyperspeedOptions = theme === 'light'
     ? {
-        onSpeedUp: () => {},
-        onSlowDown: () => {},
-        distortion: 'turbulentDistortion',
-        length: 400,
-        roadWidth: 10,
-        islandWidth: 2,
-        lanesPerRoad: 4,
-        fov: 90,
-        fovSpeedUp: 150,
-        speedUp: 2,
-        carLightsFade: 0.4,
-        totalSideLightSticks: 20,
-        lightPairsPerRoadWay: 40,
-        shoulderLinesWidthPercentage: 0.05,
-        brokenLinesWidthPercentage: 0.1,
-        brokenLinesLengthPercentage: 0.5,
-        lightStickWidth: [0.12, 0.5],
-        lightStickHeight: [1.3, 1.7],
-        movingAwaySpeed: [60, 80],
-        movingCloserSpeed: [-120, -160],
-        carLightsLength: [400 * 0.03, 400 * 0.2],
-        carLightsRadius: [0.05, 0.14],
-        carWidthPercentage: [0.3, 0.5],
-        carShiftX: [-0.8, 0.8],
-        carFloorSeparation: [0, 5],
-        colors: {
-          roadColor: 0xf7f7f7,
-          islandColor: 0xf5f5f5,
-          background: 0xe0e0e8,
-          shoulderLines: 0x404040,
-          brokenLines: 0x606060,
-          leftCars: [0xd856bf, 0x6750a2, 0xc247ac],
-          rightCars: [0x03b3c3, 0x0e5ea5, 0x324555],
-          sticks: 0x03b3c3
-        }
+      onSpeedUp: () => { },
+      onSlowDown: () => { },
+      distortion: 'turbulentDistortion',
+      length: 400,
+      roadWidth: 10,
+      islandWidth: 2,
+      lanesPerRoad: 4,
+      fov: 90,
+      fovSpeedUp: 150,
+      speedUp: 2,
+      carLightsFade: 0.4,
+      totalSideLightSticks: 20,
+      lightPairsPerRoadWay: 40,
+      shoulderLinesWidthPercentage: 0.05,
+      brokenLinesWidthPercentage: 0.1,
+      brokenLinesLengthPercentage: 0.5,
+      lightStickWidth: [0.12, 0.5],
+      lightStickHeight: [1.3, 1.7],
+      movingAwaySpeed: [60, 80],
+      movingCloserSpeed: [-120, -160],
+      carLightsLength: [400 * 0.03, 400 * 0.2],
+      carLightsRadius: [0.05, 0.14],
+      carWidthPercentage: [0.3, 0.5],
+      carShiftX: [-0.8, 0.8],
+      carFloorSeparation: [0, 5],
+      colors: {
+        roadColor: 0xf7f7f7,
+        islandColor: 0xf5f5f5,
+        background: 0xe0e0e8,
+        shoulderLines: 0x404040,
+        brokenLines: 0x606060,
+        leftCars: [0xd856bf, 0x6750a2, 0xc247ac],
+        rightCars: [0x03b3c3, 0x0e5ea5, 0x324555],
+        sticks: 0x03b3c3
       }
+    }
     : undefined; // 暗色模式使用默认配置
 
   return (
@@ -117,14 +117,13 @@ export default function Contact() {
       <div className="absolute inset-0 z-0">
         {!isMobile && <Hyperspeed effectOptions={hyperspeedOptions} />}
       </div>
-      
+
       {/* Gradient Overlay - pointer-events-none to allow mouse interaction with background */}
-      <div className={`absolute inset-0 z-[1] pointer-events-none ${
-        theme === 'light' 
-          ? 'bg-gradient-to-b from-gray-50/30 via-white/20 to-gray-50/30' 
-          : 'bg-gradient-to-b from-gray-950/60 via-gray-900/60 to-gray-950/60'
-      }`} />
-      
+      <div className={`absolute inset-0 z-[1] pointer-events-none ${theme === 'light'
+        ? 'bg-gradient-to-b from-gray-50/30 via-white/20 to-gray-50/30'
+        : 'bg-gradient-to-b from-gray-950/60 via-gray-900/60 to-gray-950/60'
+        }`} />
+
       <div className="relative max-w-7xl mx-auto z-10 pointer-events-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -148,19 +147,19 @@ export default function Contact() {
               initial={{ opacity: 0, y: 50, scale: 0.8 }}
               whileInView={{ opacity: 1, y: 0, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ 
+              transition={{
                 delay: index * 0.08,
                 type: "spring",
                 stiffness: 260,
-                damping: 20 
+                damping: 20
               }}
-              whileHover={{ 
-                y: -10, 
+              whileHover={{
+                y: -10,
                 scale: 1.05,
-                transition: { 
+                transition: {
                   type: "spring",
                   stiffness: 400,
-                  damping: 10 
+                  damping: 10
                 }
               }}
               className="pointer-events-auto"
@@ -168,15 +167,15 @@ export default function Contact() {
               <div className="relative h-full group cursor-pointer">
                 {/* Glow effect on hover */}
                 <div className={`absolute inset-0 bg-gradient-to-br ${contact.color} opacity-0 group-hover:opacity-20 blur-xl transition-opacity duration-300 rounded-2xl`} />
-                
+
                 <GlassCard className="h-full relative overflow-hidden pointer-events-auto">
                   {/* Shine effect */}
                   <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
-                  
+
                   <div className="flex flex-col items-center text-center relative z-10">
                     <motion.div
-                      whileHover={{ 
-                        scale: 1.15, 
+                      whileHover={{
+                        scale: 1.15,
                         rotate: [0, -10, 10, -5, 5, 0],
                         transition: { duration: 0.5 }
                       }}
@@ -184,11 +183,11 @@ export default function Contact() {
                     >
                       {contact.icon}
                     </motion.div>
-                    
+
                     <p className="font-bold text-xl text-gray-900 dark:text-white mb-2 group-hover:scale-105 transition-transform">
                       {contact.label}
                     </p>
-                    
+
                     {contact.link ? (
                       <motion.a
                         href={contact.link}
@@ -218,7 +217,7 @@ export default function Contact() {
             viewport={{ once: true }}
           >
             <SpotlightCard className="p-8 h-full pointer-events-auto" spotlightColor="rgba(59, 130, 246, 0.15)" allowBackgroundInteraction={true}>
-              <motion.h3 
+              <motion.h3
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -233,22 +232,22 @@ export default function Contact() {
                     initial={{ opacity: 0, x: -30, scale: 0.8 }}
                     whileInView={{ opacity: 1, x: 0, scale: 1 }}
                     viewport={{ once: true }}
-                    transition={{ 
+                    transition={{
                       delay: index * 0.1,
                       type: "spring",
                       stiffness: 200,
                       damping: 20
                     }}
-                    whileHover={{ 
-                      x: 10, 
+                    whileHover={{
+                      x: 10,
                       scale: 1.02,
                       transition: { type: "spring", stiffness: 400, damping: 10 }
                     }}
                     className="flex items-start gap-4 p-3 rounded-xl hover:bg-blue-50/50 dark:hover:bg-blue-900/10 transition-colors cursor-default group pointer-events-auto"
                   >
-                    <motion.span 
-                      whileHover={{ 
-                        scale: 1.2, 
+                    <motion.span
+                      whileHover={{
+                        scale: 1.2,
                         rotate: 360,
                         transition: { duration: 0.5 }
                       }}
@@ -271,7 +270,7 @@ export default function Contact() {
             viewport={{ once: true }}
           >
             <SpotlightCard className="p-8 h-full pointer-events-auto" spotlightColor="rgba(168, 85, 247, 0.15)" allowBackgroundInteraction={true}>
-              <motion.h3 
+              <motion.h3
                 initial={{ opacity: 0, x: 20 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
@@ -279,7 +278,7 @@ export default function Contact() {
               >
                 🤞 {t('contact.lifeCommunication')}
               </motion.h3>
-              
+
               {/* Life communication tips - 3 independent points */}
               <div className="space-y-3">
                 {lifeTips.map((tip, index) => (
@@ -288,21 +287,21 @@ export default function Contact() {
                     initial={{ opacity: 0, x: 30, scale: 0.8 }}
                     whileInView={{ opacity: 1, x: 0, scale: 1 }}
                     viewport={{ once: true }}
-                    transition={{ 
+                    transition={{
                       delay: index * 0.1,
                       type: "spring",
                       stiffness: 200,
                       damping: 20
                     }}
-                    whileHover={{ 
-                      x: -10, 
+                    whileHover={{
+                      x: -10,
                       scale: 1.02,
                       transition: { type: "spring", stiffness: 400, damping: 10 }
                     }}
                     className="flex items-start gap-3 p-3 rounded-xl hover:bg-purple-50/50 dark:hover:bg-purple-900/10 transition-colors cursor-default group pointer-events-auto"
                   >
                     <motion.span
-                      whileHover={{ 
+                      whileHover={{
                         scale: 1.3,
                         rotate: 360,
                         transition: { duration: 0.5 }
@@ -330,7 +329,7 @@ export default function Contact() {
           <GlassCard className="inline-block pointer-events-auto">
             <motion.img
               whileHover={{ scale: 1.05 }}
-              src="/imgs/wechat-image-rp2a.png"
+              src="/imgs/wechat-image.png"
               alt="WeChat QR Code"
               className="w-56 h-56 rounded-lg"
             />

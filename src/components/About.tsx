@@ -12,7 +12,7 @@ export default function About() {
   const { t } = useTranslation()
   const { theme } = useTheme()
   const isMobile = isMobileOrTablet()
-  
+
   const traits = [
     { icon: <Heart className="w-6 h-6" />, text: t('about.trait1'), color: 'from-red-500 to-pink-500' },
     { icon: <Eye className="w-6 h-6" />, text: t('about.trait2'), color: 'from-blue-500 to-cyan-500' },
@@ -24,7 +24,7 @@ export default function About() {
   const goodAt = [t('about.goodAt1'), t('about.goodAt2'), t('about.goodAt3'), t('about.goodAt4'), t('about.goodAt5')]
 
   // Floating Lines 渐变色配置：浅色模式使用温暖紫粉色渐变，暗色模式使用冷艳蓝紫色渐变
-  const linesGradient = theme === 'light' 
+  const linesGradient = theme === 'light'
     ? ['#ec4899', '#d946ef', '#c084fc', '#a78bfa', '#818cf8'] // 粉紫色渐变
     : ['#3b82f6', '#6366f1', '#8b5cf6', '#a855f7', '#d946ef'] // 蓝紫色渐变
 
@@ -32,7 +32,7 @@ export default function About() {
     <section id="about" className="relative py-20 px-4 overflow-hidden bg-white dark:bg-gray-950">
       {/* Floating Lines Background */}
       <div className="absolute inset-0 z-0">
-        <FloatingLines 
+        <FloatingLines
           linesGradient={linesGradient}
           lineCount={6}
           lineDistance={4}
@@ -44,10 +44,10 @@ export default function About() {
           staticMode={isMobile}
         />
       </div>
-      
+
       {/* Light Gradient Overlay - pointer-events-none to allow mouse interaction with background */}
       <div className="absolute inset-0 z-[1] bg-gradient-to-b from-transparent via-white/10 to-transparent dark:from-transparent dark:via-gray-900/20 dark:to-transparent pointer-events-none" />
-      
+
       <div className="relative max-w-7xl mx-auto z-10 pointer-events-none">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}
@@ -57,7 +57,7 @@ export default function About() {
         >
           🖼️ <GradientText>{t('about.title')}</GradientText>
         </motion.h2>
-        
+
         <div className="grid md:grid-cols-2 gap-6 mb-12">
           {traits.map((trait, index) => (
             <motion.div

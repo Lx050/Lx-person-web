@@ -23,8 +23,8 @@ export default function Hero() {
     <section id="hero" className="relative min-h-screen flex items-center justify-center px-4 py-20 overflow-hidden">
       {/* Liquid Ether Background */}
       <div className="absolute inset-0 z-0">
-        <LiquidEther 
-          colors={liquidEtherColors} 
+        <LiquidEther
+          colors={liquidEtherColors}
           backgroundMode={theme === 'light' ? 'light' : 'dark'}
           autoDemo={!isMobile}
           autoIntensity={isMobile ? 1.0 : 2.2}
@@ -35,7 +35,7 @@ export default function Hero() {
           staticMode={isMobile}
         />
       </div>
-      
+
       {/* Gradient Overlay - pointer-events-none to allow mouse interaction with background */}
       <div className="absolute inset-0 z-[1] bg-gradient-to-br from-blue-50/30 via-white/20 to-purple-50/30 dark:from-gray-900/30 dark:via-blue-900/20 dark:to-purple-900/30 pointer-events-none" />
 
@@ -47,7 +47,7 @@ export default function Hero() {
             <motion.div
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
-              transition={{ 
+              transition={{
                 type: "spring",
                 stiffness: 260,
                 damping: 20,
@@ -56,10 +56,10 @@ export default function Hero() {
               className="flex-shrink-0 w-full max-w-xs sm:max-w-sm lg:max-w-md xl:max-w-lg pointer-events-auto"
             >
               <ProfileCard
-                avatarUrl="/imgs/profile/profile.png"
+                avatarUrl="/imgs/profile/Lx.png"
                 name={t('hero.name')}
                 title={t('hero.role')}
-                handle="Eyre921"
+                handle="Lx"
                 showUserInfo={false}
                 enableTilt={true}
                 enableMobileTilt={isMobile ? false : true}
@@ -121,7 +121,7 @@ export default function Hero() {
                 className="flex flex-wrap justify-center md:justify-start gap-4"
               >
                 <motion.a
-                  href="https://github.com/Eyre921"
+                  href="https://github.com/Lx050"
                   target="_blank"
                   whileHover={{ scale: 1.05, boxShadow: '0 0 25px rgba(59, 130, 246, 0.5)' }}
                   whileTap={{ scale: 0.95 }}
@@ -131,7 +131,7 @@ export default function Hero() {
                   {t('hero.github')}
                 </motion.a>
                 <motion.a
-                  href="mailto:eyre@hnu.edu.cn"
+                  href="mailto:lwx@stumail.nwu.edu.cn"
                   whileHover={{ scale: 1.05, boxShadow: '0 0 25px rgba(168, 85, 247, 0.5)' }}
                   whileTap={{ scale: 0.95 }}
                   className="flex items-center gap-2 px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-purple-600 text-white font-semibold shadow-lg hover:shadow-purple-500/50 transition-shadow pointer-events-auto"

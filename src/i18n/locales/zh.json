@@ -7,11 +7,11 @@
     "contact": "联系方式"
   },
   "hero": {
-    "name": "符航康",
+    "name": "梁博星",
     "role": "自己的CEO",
-    "greeting": "Hi! 我是符航康",
+    "greeting": "Hi! 我是梁博星",
     "subtitle": "一名关注且热爱 AI 技术的年轻人",
-    "university": "湖南大学 2024 级 计算机科学与技术「人工智能班」",
+    "university": "西北大学 2024 级 智能科学与技术",
     "description": "一名战略驱动、系统化思考、高度务实的机会主义者。",
     "intro": "一名 AI 原生的年轻人，热爱探索未知领域、收集整理有用的知识并分享。持续发现并实现可以由 AI 加速的问题，希望成为一名优秀的智能体工程师。",
     "quote": "Dots become lines when the time clicks.",
@@ -81,11 +81,11 @@
     "pursuit3Desc": "淋过雨的人，会想为他者打伞。",
     "milestonesTitle": "2025 年的成就",
     "milestone1": "有了产品意识的启蒙，学活从 Founder 的视角看待问题，全方位锻炼能力",
-    "milestone2": "参加华为云 ASTRO 并取得一等奖",
-    "milestone3": "参加中国大学生计算机设计大赛并取得省一&国二",
-    "milestone4": "参加HNU CTF并取得一等奖",
-    "milestone5": "为一家年流水五亿公司做AI培训，挣到第一桶金",
-    "milestone6": "全栈完成多租户架构订单管理系统开发、部署与运维",
+    "milestone2": "参加中国大学生计算机设计大赛并取得省一",
+    "milestone3": "加入小米校园俱乐部",
+    "milestone4": "参加抖音AI创变者计划，交到新朋友",
+    "milestone5": "使用多维表格为学校空调项目整理数据，挣到第一桶金",
+    "milestone6": "参加Rokid大赛，期待在硬件更上一层楼",
     "milestone7": "接下多个活动的SaaS网页制作外包",
     "milestone8": "开始一场持续二十年的「文明之旅」"
   },
@@ -112,6 +112,6 @@
     "hyperspeedHint": "提示：在电脑端长按页面左右的空白区域，或许会发生一点神奇的事情。"
   },
   "common": {
-    "loadingEntering": "正在进入 Eyre 的个人主页…"
+    "loadingEntering": "正在进入 Lx 的个人主页…"
   }
 }

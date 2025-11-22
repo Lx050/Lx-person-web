@@ -173,4 +173,4 @@ export const ChromaGrid = ({
 };
 
 export default ChromaGrid;
-  const isMobile = isMobileOrTablet();
+const isMobile = isMobileOrTablet();

@@ -30,17 +30,17 @@ export default function Navbar() {
         >
           <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full blur-lg opacity-20 dark:opacity-30" />
           <img
-            src="/imgs/logo2025-wk6w.png"
-            alt="Eyre Logo"
+            src="/imgs/logo.png"
+            alt="Lx Logo"
             className="relative w-10 h-10 rounded-full border-2 border-blue-200 dark:border-white/20"
           />
         </motion.div>
-        <motion.p 
+        <motion.p
           className="font-bold text-gray-900 dark:text-white ml-3 text-lg"
           whileHover={{ scale: 1.05 }}
         >
           <span className="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-500 bg-clip-text text-transparent">
-            Eyre
+            Lx
           </span>
         </motion.p>
       </div>
@@ -54,9 +54,9 @@ export default function Navbar() {
           { id: 'skills', label: t('nav.skills') },
           { id: 'contact', label: t('nav.contact') }
         ].map((item) => (
-          <motion.div 
+          <motion.div
             key={item.id}
-            whileHover={{ scale: 1.05 }} 
+            whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
             <Button
