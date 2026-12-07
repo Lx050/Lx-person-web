@@ -56,7 +56,7 @@ export default function Hero() {
               className="flex-shrink-0 w-full max-w-xs sm:max-w-sm lg:max-w-md xl:max-w-lg pointer-events-auto"
             >
               <ProfileCard
-                avatarUrl="/imgs/profile/Lx1.png"
+                avatarUrl={`${import.meta.env.BASE_URL}imgs/profile/Lx1.png`}
                 name={t('hero.name')}
                 title={t('hero.role')}
                 handle="Lx"

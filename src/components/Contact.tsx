@@ -329,7 +329,7 @@ export default function Contact() {
           <GlassCard className="inline-block pointer-events-auto">
             <motion.img
               whileHover={{ scale: 1.05 }}
-              src="/imgs/wechat-image.png"
+              src={`${import.meta.env.BASE_URL}imgs/wechat-image.png`}
               alt="WeChat QR Code"
               className="w-56 h-56 rounded-lg"
             />

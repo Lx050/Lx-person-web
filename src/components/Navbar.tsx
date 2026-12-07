@@ -30,7 +30,7 @@ export default function Navbar() {
         >
           <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-600 rounded-full blur-lg opacity-20 dark:opacity-30" />
           <img
-            src="/imgs/logo.png"
+            src={`${import.meta.env.BASE_URL}imgs/logo.png`}
             alt="Lx Logo"
             className="relative w-10 h-10 rounded-full border-2 border-blue-200 dark:border-white/20"
           />
