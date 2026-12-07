@@ -103,7 +103,7 @@
   avatarUrl="/imgs/profile/profile.png"
   
   // 基本信息
-  name="符航康 (Eyre)"
+  name="梁博星 (Eyre)"
   title={t('hero.subtitle')}     // "一名关注且热爱 AI 技术的年轻人"
   handle="Eyre921"               // GitHub handle
   status="在线"                   // 状态
@@ -303,7 +303,7 @@ className="
 ```json
 {
   "hero": {
-    "greeting": "Hi! 我是符航康",
+    "greeting": "Hi! 我是梁博星",
     "subtitle": "一名关注且热爱 AI 技术的年轻人",
     "contact": "联系我"
   }

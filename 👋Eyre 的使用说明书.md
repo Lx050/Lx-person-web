@@ -4,7 +4,7 @@
 
 [![img](https://eyre-halo.oss-cn-hangzhou.aliyuncs.com/image.png)](https://eyre-halo.oss-cn-hangzhou.aliyuncs.com/image.png)
 
-👋Hi! 我是符航康，
+👋Hi! 我是梁博星，
 
 一名关注且热爱 AI 技术的年轻人。
 
@@ -22,7 +22,7 @@
 
 # 👋 快速了解我
 
-Hi! 我是符航康，湖南大学 2024 级 计算机科学与技术「人工智能班」本科生 ，
+Hi! 我是梁博星，湖南大学 2024 级 计算机科学与技术「人工智能班」本科生 ，
 
 **一名战略驱动、系统化思考、高度务实的机会主义者。**
 

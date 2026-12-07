@@ -1,4 +1,4 @@
-# 符航康的个人主页
+# 梁博星的个人主页
 
 一个现代化的个人主页项目，使用 React + TypeScript + Vite 构建，集成了 HeroUI 和 shadcn/ui 组件库。
 
@@ -109,7 +109,7 @@ MIT
 
 ## 作者
 
-符航康 (Eyre)
+梁博星 (Eyre)
 - GitHub: [@Eyre921](https://github.com/Eyre921)
 - Email: eyre@hnu.edu.cn
 - Website: [NFEyre.top](https://nfeyre.top/)
